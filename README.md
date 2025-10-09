@@ -1,4 +1,5 @@
 Unit Testing Assignment (Dataquest Tutorial)
+Author: Nishit Grover (M15329773)
 
 Structure:
 
@@ -29,17 +30,3 @@ How to run each section's tests:
   - Section 4: `cd sections/section4 && python3 -m unittest -v`
   - Section 5: `cd sections/section5 && python3 -m unittest -v`
   - Section 6: `cd sections/section6 && python3 -m unittest -v`
-
-Evidence photos (one per section):
-
-- Include in a single photo:
-  - Terminal with unit test output
-  - Computer date/time visible in the menu bar
-  - Student ID card held against the screen (name and photo visible; numbers may be redacted)
-- Save as `sectionN.jpg` in `evidence/` (accepted: .jpg/.jpeg/.png)
-
-Notes:
-
-- These examples use only Python's standard library (`unittest`, `unittest.mock`). No external dependencies are required.
-- Run `python3 --version` to ensure Python 3 is used.
-
